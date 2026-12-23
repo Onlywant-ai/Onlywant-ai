@@ -45,4 +45,4 @@ AI · 영상 · 인디게임 기록<br>하고 싶은 걸 직접 돌려보고 올
 </tr>
 </table>
 
-문의는 인스타그램 [@onlywant.ai](https://www.instagram.com/onlywant.ai/)로 보내 주세요.
+문의는 이메일 onlywant.ai@gmail.com 또는 인스타그램 [@onlywant.ai](https://www.instagram.com/onlywant.ai/)로 보내 주세요.
