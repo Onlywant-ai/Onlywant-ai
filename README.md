@@ -1,4 +1,6 @@
-<p><picture><source media="(max-width: 600px)" srcset="assets/line-title-m.png"><img src="assets/line-title.png" width="100%" align="top" alt="걸어 들어갈 수 있는 장소를 만듭니다"></picture><a href="https://onlywant-ai.github.io/yunagi-station/"><picture><source media="(max-width: 600px)" srcset="assets/line-1-m.png"><img src="assets/line-1.png" width="20%" align="top" alt="첫 번째 역, 유나기역"></picture></a><a href="https://onlywant-ai.github.io/cheongju-cheoldanggan/"><picture><source media="(max-width: 600px)" srcset="assets/line-2-m.png"><img src="assets/line-2.png" width="20%" align="top" alt="두 번째 역, 철당간 광장"></picture></a><a href="https://onlywant-ai.github.io/haemu-baths/"><picture><source media="(max-width: 600px)" srcset="assets/line-3-m.png"><img src="assets/line-3.png" width="20%" align="top" alt="세 번째 역, 해무 수영장"></picture></a><a href="https://onlywant-ai.github.io/cheoldanggan-street/"><picture><source media="(max-width: 600px)" srcset="assets/line-4-m.png"><img src="assets/line-4.png" width="20%" align="top" alt="네 번째 역, 비 갠 성안길"></picture></a><a href="https://github.com/onlywant-ai/cheongmyeong-station"><picture><source media="(max-width: 600px)" srcset="assets/line-5-m.png"><img src="assets/line-5.png" width="20%" align="top" alt="가장 최근 역, 청명역"></picture></a></p>
+## 02년생 졸업예정 대학생의 AI·바이브코딩 성장기
+
+AI · 영상 · 인디게임 기록<br>하고 싶은 걸 직접 돌려보고 올려요
 
 <table>
 <tr>
