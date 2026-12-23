@@ -6,7 +6,8 @@
 <a href="https://github.com/onlywant-ai/cheongmyeong-station"><img src="assets/cheongmyeong.jpg" width="100%" alt="무너진 천장으로 햇빛이 들어오는 청명역 승강장"></a>
 <h3>청명역</h3>
 물에 잠긴 폐역을 탐험하는 어드벤처<br>
-<a href="https://github.com/onlywant-ai/cheongmyeong-station">코드 보기</a>
+<a href="https://github.com/onlywant-ai/cheongmyeong-station">코드 보기</a><br>
+<a href="https://app.notion.com/p/43ffd4d35d7681da8b88d6cdcba7a617">만든 과정</a>
 </td>
 </tr>
 <tr>
@@ -41,3 +42,5 @@
 </td>
 </tr>
 </table>
+
+문의는 인스타그램 [@onlywant.ai](https://www.instagram.com/onlywant.ai/)로 보내 주세요.
